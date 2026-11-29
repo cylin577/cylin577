@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">cylin577&#39;s GitHub Stats, Rank: C+</title>
-        <desc id="descId">Total Stars Earned: 18, Total Commits  (last year) : 103, Total PRs: 8, Total Issues: 23, Contributed to (last year): 16</desc>
+        <desc id="descId">Total Stars Earned: 18, Total Commits  (last year) : 103, Total PRs: 8, Total Issues: 26, Contributed to (last year): 19</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 191.30748846972435;
+        stroke-dashoffset: 190.42404022415334;
       }
     }
   
@@ -214,7 +214,7 @@
         x="224.01"
         y="12.5"
         data-testid="issues"
-      >23</text>
+      >26</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="contribs"
-      >16</text>
+      >19</text>
     </g>
   </g>
     </svg>
